@@ -2,6 +2,8 @@
 
 ## Unreleased — distribution policy
 
+- Point the seven unchanged SheetSage V1 handcrafted v0.2 assets to the public, commit-pinned OpenMIRLab HF mirror; preserve checksum verification and legacy URL/cache behavior. V2 is unaffected and model weights remain CC BY-NC-SA 3.0.
+
 - Reorder the README to credit the SheetSage1/2 authors before package details, put installation before Quick Start, and make the current inference scope and support path explicit.
 - Stop publishing new versions to PyPI; GitHub source is the maintained installation channel. GitHub release CI continues to run verification and build checks.
 

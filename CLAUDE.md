@@ -263,8 +263,9 @@ python -m build
 python tools/check_distribution_boundary.py dist/*.whl dist/*.tar.gz
 ```
 
-The installed-byte gate allows five explicit new transcription modules and the
-precise additive root exports. Historical runtime hashes remain immutable.
+The installed-byte gate allows five explicit new transcription modules, the
+precise additive root exports, and two exact-hash-approved public-host checkpoint
+metadata payloads in `tools/verify_installed.py`. Historical runtime hashes remain immutable.
 The source archive includes the result-semantics document. The public MIR skills
 capability map is updated in the same window. Integration fixtures do not certify
 natural whole-song structure quality; the 305-second repeated music/silence smoke

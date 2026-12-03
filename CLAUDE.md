@@ -1,6 +1,6 @@
 # sheetsage-infer
 
-The top-level README follows the OpenMIRLab sequence: Why this exists, upstream Acknowledgments and Citation, Features, Scope, Install, Quick Start, details, Development, License and Support. Keep the V1 checkpoint access limitation and V2 source-rights uncertainty visible when editing it; a successful package install is not a working fresh V1 inference run.
+The top-level README follows the OpenMIRLab sequence: Why this exists, upstream Acknowledgments and Citation, Features, Scope, Install, Quick Start, details, Development, License and Support. Keep the public, pinned V1 checkpoint fallback, its CC BY-NC-SA 3.0 terms and the separate V2 source-rights uncertainty visible when editing it; a successful package install is not a working fresh inference run.
 
 Inference-only fork of [SheetSage](https://github.com/chrisdonahue/sheetsage) (audio -> lead
 sheet: melody + chords). Install the maintained source from GitHub (previously published as
@@ -263,8 +263,9 @@ python -m build
 python tools/check_distribution_boundary.py dist/*.whl dist/*.tar.gz
 ```
 
-The installed-byte gate allows five explicit new transcription modules and the
-precise additive root exports. Historical runtime hashes remain immutable.
+The installed-byte gate allows five explicit new transcription modules, the
+precise additive root exports, and two exact-hash-approved public-host checkpoint
+metadata payloads in `tools/verify_installed.py`. Historical runtime hashes remain immutable.
 The source archive includes the result-semantics document. The public MIR skills
 capability map is updated in the same window. Integration fixtures do not certify
 natural whole-song structure quality; the 305-second repeated music/silence smoke
@@ -273,3 +274,14 @@ exercises actual 300-second windows, not perceptual segmentation accuracy.
 Paper preset file/bytes/stream decoding requires upstream torchaudio.info. Tested
 modern torchaudio builds lack it; the shared facade explains this limitation.
 Paper waveform inputs bypass that reader and are independently verified.
+
+
+## V1 public checkpoint hosting
+
+The seven original V1 handcrafted v0.2 assets are hosted publicly under
+`openmirlab/sheetsage-v02-handcrafted`, pinned by `huggingface_revision` in
+`config/checkpoints.toml`. Preserve original checksums, URL overrides, URL-first
+fallback order and cache semantics. The legacy sheetsage.json is not runtime
+truth but remains consistent for compatibility. No HF token is required for
+these public assets; V2/Jukebox sources are separate. Verify actual uncached
+acquisition before claiming availability. The model license remains CC BY-NC-SA 3.0.

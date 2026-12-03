@@ -1,7 +1,8 @@
 """Verify an installed wheel outside its checkout against the pre-delivery payload.
 
 Reads the installed package, checkout, and immutable delivery hash manifest. Never
-loads models or downloads assets. Fails on extra/missing/changed runtime files.
+loads models or downloads assets. Fails on extra/missing/changed runtime files;
+the two explicitly approved public-host metadata payloads have separate pinned hashes.
 """
 
 from __future__ import annotations
@@ -13,6 +14,12 @@ import json
 from pathlib import Path
 
 from check_distribution_boundary import ADDITIVE_RUNTIME_FILES
+
+# Only hosting metadata changed; original inference code and baseline remain immutable.
+PUBLIC_CHECKPOINT_METADATA = {
+    "sheetsage/assets/sheetsage.json": "01ff858e21d26685af5697741d58502ebbacfc4964575fdd99d8a317e32ad3bd",
+    "sheetsage/config/checkpoints.toml": "573003170ebf1aea31936278315c899b8ad7c6374003a4d16570a69ccf80f6f7",
+}
 
 
 def main():
@@ -34,6 +41,9 @@ def main():
     for name, path in files.items():
         raw = path.read_bytes()
         assert raw == (checkout / name).read_bytes(), name
+        if name in PUBLIC_CHECKPOINT_METADATA:
+            assert hashlib.sha256(raw).hexdigest() == PUBLIC_CHECKPOINT_METADATA[name], name
+            continue
         if name in ADDITIVE_RUNTIME_FILES:
             continue
         if name == "sheetsage/__init__.py":
@@ -68,7 +78,8 @@ def main():
     else:
         raise AssertionError("Closed installed session loaded")
     print(json.dumps({"installed": str(installed), "version": __version__,
-                      "source_identical_files": len(files), "unchanged_runtime_files": 27,
+                      "source_identical_files": len(files), "unchanged_runtime_files": len(baseline["runtime_sha256"]) - len(PUBLIC_CHECKPOINT_METADATA),
+                      "authorized_checkpoint_metadata_files": len(PUBLIC_CHECKPOINT_METADATA),
                       "additive_init_exports_only": True, "asset_tags": len(tags)}))
 
 

@@ -7,12 +7,13 @@ path = "sheetsage/v0.2/oafmelspec_moments.npy"
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/oafmelspec_moments.npy"
 integrity_algorithm = "sha256"
 integrity_digest = "81d20995052676ca4cd60afd2657c8fa0c10e21c0895b39cda85fe3f4d1255e5"
-size_bytes = 0
+size_bytes = 1960
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "oafmelspec_moments.npy"
 
 [artifacts.sheetsage_v02_handcrafted_melody_cfg]
@@ -21,12 +22,13 @@ path = "sheetsage/v0.2/0919_00_e0830_oafmelspecnorm/7d82e6839e582936ea428a823a0d
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/0919_00_e0830_oafmelspecnorm/7d82e6839e582936ea428a823a0d868075a52dc5.cfg.json"
 integrity_algorithm = "sha1"
 integrity_digest = "7d82e6839e582936ea428a823a0d868075a52dc5"
-size_bytes = 0
+size_bytes = 403
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_00_e0830_oafmelspecnorm/7d82e6839e582936ea428a823a0d868075a52dc5.cfg.json"
 
 [artifacts.sheetsage_v02_handcrafted_melody_model]
@@ -35,12 +37,13 @@ path = "sheetsage/v0.2/0919_00_e0830_oafmelspecnorm/model.pt"
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/0919_00_e0830_oafmelspecnorm/model.pt"
 integrity_algorithm = "sha256"
 integrity_digest = "70f10a4146da8f1294597516622901d93621c5cd1bbb4e9dc831f9c43c081ef4"
-size_bytes = 0
+size_bytes = 59496040
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_00_e0830_oafmelspecnorm/model.pt"
 
 [artifacts.sheetsage_v02_handcrafted_harmony_cfg]
@@ -49,12 +52,13 @@ path = "sheetsage/v0.2/0919_02_e0908_oafmelspecnorm/5b739ce5efa2b6d4d70c5f1feac8
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/0919_02_e0908_oafmelspecnorm/5b739ce5efa2b6d4d70c5f1feac802684f0ee6f4.cfg.json"
 integrity_algorithm = "sha1"
 integrity_digest = "5b739ce5efa2b6d4d70c5f1feac802684f0ee6f4"
-size_bytes = 0
+size_bytes = 402
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_02_e0908_oafmelspecnorm/5b739ce5efa2b6d4d70c5f1feac802684f0ee6f4.cfg.json"
 
 [artifacts.sheetsage_v02_handcrafted_melody_step]
@@ -63,12 +67,13 @@ path = "sheetsage/v0.2/0919_00_e0830_oafmelspecnorm/step.pkl"
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/0919_00_e0830_oafmelspecnorm/step.pkl"
 integrity_algorithm = "sha256"
 integrity_digest = "287bdfc444a79ebee76722726d29f57169d2170c95363ed122866ea534206006"
-size_bytes = 0
+size_bytes = 6
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_00_e0830_oafmelspecnorm/step.pkl"
 
 [artifacts.sheetsage_v02_handcrafted_harmony_step]
@@ -77,12 +82,13 @@ path = "sheetsage/v0.2/0919_02_e0908_oafmelspecnorm/step.pkl"
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/0919_02_e0908_oafmelspecnorm/step.pkl"
 integrity_algorithm = "sha256"
 integrity_digest = "06fa1073e4fea8a9af2e5560e11f67fc91b6089d218d872f0b70cad5318fd583"
-size_bytes = 0
+size_bytes = 6
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_02_e0908_oafmelspecnorm/step.pkl"
 
 [artifacts.sheetsage_v02_handcrafted_harmony_model]
@@ -91,12 +97,13 @@ path = "sheetsage/v0.2/0919_02_e0908_oafmelspecnorm/model.pt"
 url = "https://sheetsage.s3.amazonaws.com/sheetsage/v0.2/0919_02_e0908_oafmelspecnorm/model.pt"
 integrity_algorithm = "sha256"
 integrity_digest = "d7f6dae6902618ba285d78459010a5388002efcd685f1f2ce334297eec6c799f"
-size_bytes = 0
+size_bytes = 59512452
 license = "CC BY-NC-SA 3.0"
 provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
-updated_at = "2026-07-21"
-huggingface_repo = "bernie40916/phonon-sheetsage-v02-handcrafted"
+updated_at = "2026-12-03"
+huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_02_e0908_oafmelspecnorm/model.pt"
 
 [artifacts.sheetsage_v02_jukebox_melody_cfg]

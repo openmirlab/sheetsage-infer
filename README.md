@@ -68,7 +68,7 @@ Cite the original work for the backend you use:
 
 ## Scope
 
-This package maintains inference only: model adapters, audio decoding, result conversion, verified checkpoint resolution and exports. It does not ship training code, datasets or model weights. V1's handcrafted checkpoint URLs currently deny unauthenticated access; a fresh V1 installation requires separately acquired verified files. SheetSage2 Python source is fetched at a pinned revision because its redistribution terms remain unresolved.
+This package maintains inference only: model adapters, audio decoding, result conversion, verified checkpoint resolution and exports. It does not ship training code, datasets or model weights. V1's handcrafted checkpoints have a public, commit-pinned OpenMIRLab Hugging Face fallback; the legacy S3 URLs may deny access. SheetSage2 Python source is fetched at a pinned revision because its redistribution terms remain unresolved.
 
 ## Install
 
@@ -262,11 +262,17 @@ Checkpoint manifests own URLs, revisions and digests:
 | V1 | [checkpoints.toml](sheetsage/config/checkpoints.toml) | `~/.sheetsage` | `SHEETSAGE_CACHE_DIR`, `SHEETSAGE_ASSET_URL_<TAG>` |
 | V2 | [sheetsage2.json](sheetsage/config/sheetsage2.json) | `~/.sheetsage/sheetsage2` | `cache_dir`, `SHEETSAGE2_CACHE_DIR` (otherwise under the V1 cache root) |
 
-**V1 access limitation:** on 2026-10-03, all seven handcrafted checkpoint URLs
-returned S3 HTTP 403 and their Hugging Face fallbacks returned HTTP 401 without
-credentials. Fresh inference needs separately available, checksum-verified
-files. See [cached verification](tools/README.md#delivery-and-portable-cpu-verification)
-for the recorded access and baseline evidence.
+**V1 (original SheetSage, checkpoint release v0.2):** the seven handcrafted
+assets are mirrored publicly at
+[openmirlab/sheetsage-v02-handcrafted](https://huggingface.co/openmirlab/sheetsage-v02-handcrafted/tree/5a49b7403d47a13e3cda0954d6e7d856e553a3da),
+pinned to `5a49b7403d47a13e3cda0954d6e7d856e553a3da` in the runtime catalog. Downloads require no Hugging Face token;
+all original file digests are unchanged. The legacy S3 URLs remain first in the
+existing URL/fallback chain, including operator overrides. The public mirror
+replaces the former private `bernie40916/phonon-sheetsage-v02-handcrafted` fallback;
+HF redirects its old URL for existing consumers. This is **not SheetSage2**.
+Model weights remain **CC BY-NC-SA 3.0**; public hosting grants no commercial-use
+permission. See [cached verification](tools/README.md#delivery-and-portable-cpu-verification)
+for historical access failures and numerical baseline evidence.
 
 **V2:** first load fetches about 2.76 GB of weights plus pinned Python/config
 files. `load()` verifies every SHA-256 before executing upstream code; model

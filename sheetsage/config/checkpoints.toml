@@ -13,7 +13,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "oafmelspec_moments.npy"
 
 [artifacts.sheetsage_v02_handcrafted_melody_cfg]
@@ -28,7 +28,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_00_e0830_oafmelspecnorm/7d82e6839e582936ea428a823a0d868075a52dc5.cfg.json"
 
 [artifacts.sheetsage_v02_handcrafted_melody_model]
@@ -43,7 +43,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_00_e0830_oafmelspecnorm/model.pt"
 
 [artifacts.sheetsage_v02_handcrafted_harmony_cfg]
@@ -58,7 +58,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_02_e0908_oafmelspecnorm/5b739ce5efa2b6d4d70c5f1feac802684f0ee6f4.cfg.json"
 
 [artifacts.sheetsage_v02_handcrafted_melody_step]
@@ -73,7 +73,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_00_e0830_oafmelspecnorm/step.pkl"
 
 [artifacts.sheetsage_v02_handcrafted_harmony_step]
@@ -88,7 +88,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_02_e0908_oafmelspecnorm/step.pkl"
 
 [artifacts.sheetsage_v02_handcrafted_harmony_model]
@@ -103,7 +103,7 @@ provenance = "SheetSage v0.2 release assets"
 source_revision = "v0.2"
 updated_at = "2026-12-03"
 huggingface_repo = "openmirlab/sheetsage-v02-handcrafted"
-huggingface_revision = "8109373b06a991d9193bc94967d08a4ece4d48d3"
+huggingface_revision = "5a49b7403d47a13e3cda0954d6e7d856e553a3da"
 huggingface_filename = "0919_02_e0908_oafmelspecnorm/model.pt"
 
 [artifacts.sheetsage_v02_jukebox_melody_cfg]

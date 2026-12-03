@@ -264,8 +264,8 @@ Checkpoint manifests own URLs, revisions and digests:
 
 **V1 (original SheetSage, checkpoint release v0.2):** the seven handcrafted
 assets are mirrored publicly at
-[openmirlab/sheetsage-v02-handcrafted](https://huggingface.co/openmirlab/sheetsage-v02-handcrafted/tree/8109373b06a991d9193bc94967d08a4ece4d48d3),
-pinned to `8109373b06a991d9193bc94967d08a4ece4d48d3` in the runtime catalog. Downloads require no Hugging Face token;
+[openmirlab/sheetsage-v02-handcrafted](https://huggingface.co/openmirlab/sheetsage-v02-handcrafted/tree/5a49b7403d47a13e3cda0954d6e7d856e553a3da),
+pinned to `5a49b7403d47a13e3cda0954d6e7d856e553a3da` in the runtime catalog. Downloads require no Hugging Face token;
 all original file digests are unchanged. The legacy S3 URLs remain first in the
 existing URL/fallback chain, including operator overrides. The public mirror
 replaces the former private `bernie40916/phonon-sheetsage-v02-handcrafted` fallback;
